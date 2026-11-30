@@ -62,7 +62,12 @@ categories:
       - name: Favicon提取器
         url: https://favicondl.com/zh/
         faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Ffavicondl.com%2Ffavicons%2Fandroid-chrome-512x512.png
-        description: "提取与下载SVG"
+        description: "提取与下载SVG"  
+        
+      - name: Base64
+        url: https://www.base64-image.de/
+        faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Fwww.base64-image.de%2Ffavicon.svg
+        description: "Icon转换器"
         
       - name: 油管下载器
         url: https://y2down.cc/enir/
