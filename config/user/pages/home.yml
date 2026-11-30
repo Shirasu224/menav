@@ -75,7 +75,7 @@ categories:
         
       - name: "引擎"
         description: "Moteur"
-        faviconUrl: https://shirasu224.github.io/menav/gramophone-svgrepo-com.svg
+        faviconUrl: https://shirasu224.github.io/menav/icons/gramophone-svgrepo-com.svg
         url: https://shirasu224.github.io/menav/Moteur.htm 
         
       - name: "专业人士" 
