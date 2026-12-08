@@ -44,13 +44,23 @@ categories:
   - name: 实用工具
     icon: fa-solid fa-wrench
     sites:
-      - name: 速写参考
+      - name: 模特速写
         url: https://line-of-action.com/zh
         faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Fline-of-action.com%2Fandroid-chrome-512x512.png
         description: "Line Of Action"
         
+      - name: 模型姿势参考
+        url: https://www.posemaniacs.com/zh-Hans
+        faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Fwww.posemaniacs.com%2Fposemaniacs_p.png
+        description: "PoseManiacs"
+        
+      - name: 参考图库
+        url: https://www.surfcg.com/index?by=2
+        faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Fwww.surfcg.com%2Ffavicon.ico
+        description: "SurFcg"
+        
       - name: 找英语表达词
-        url: https://motjuste.online/
+        url: https://www.surfcg.com/index?by=2
         faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Fmotjuste.online%2Ffavicon.svg
         description: "Find the words you mean."
         
