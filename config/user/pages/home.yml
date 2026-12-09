@@ -110,7 +110,7 @@ categories:
       - name: "卡普格拉妄想症"
         description: "The Capgras Delusion"
         faviconUrl: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMTIgMTIiPgoJPHBhdGggZD0iTTAgMGgxMnYxMkgweiIgZmlsbD0ibm9uZSIgLz4KCTxwYXRoIGZpbGw9IiNiMDM1MzUiIGQ9Ik01IDJhMSAxIDAgMCAwLTEgMXYxSDNhMSAxIDAgMCAwLTEgMXYyYTEgMSAwIDAgMCAxIDFoMXYxYTEgMSAwIDAgMCAxIDFoMmExIDEgMCAwIDAgMS0xVjhoMWExIDEgMCAwIDAgMS0xVjVhMSAxIDAgMCAwLTEtMUg4VjNhMSAxIDAgMCAwLTEtMXoiIC8+Cjwvc3ZnPgo=
-        url:  https://shirasu224.github.io/menav/The_Capgras_Delusion.htm
+        url: https://shirasu224.github.io/menav/The_Capgras_Delusion.htm
         
   - name: "医狙 - Bush Medicine"
     slug: Bush Medicine
@@ -118,7 +118,7 @@ categories:
       - name: "追求连环杀手"
         description: "Courting a Serial Killer"
         faviconUrl: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPgoJPHBhdGggZD0iTTAgMGgyNHYyNEgweiIgZmlsbD0ibm9uZSIgLz4KCTxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLW1pdGVybGltaXQ9IjMuNSIgc3Ryb2tlLXdpZHRoPSIxLjUiIGQ9Im0xMiAyMC41bC0zLjI1LTZMNS41IDEwbC0yLTZtNS4yNSAxMC41bDEtNS41TTUuNSAxMGwxLjc1LTUuNW00Ljc1IDE2bDMuMjUtNkwxOC41IDEwbDItNm0tNS4yNSAxMC41bC0xLTUuNW00LjI1IDFsLTEuNzUtNS41IiAvPgo8L3N2Zz4K
-        url:  https://shirasu224.github.io/menav/Courting_a_Serial_Killer/Courting_a_Serial_Killer.htm
+        url: https://shirasu224.github.io/menav/Courting_a_Serial_Killer/Courting_a_Serial_Killer.htm
         
   - name: "狙烧 - Bush Fire"
     slug: Bush Fire
