@@ -45,6 +45,49 @@ const fontAwesomePreload = `<link rel="preload" href="${fontAwesomeCssUrl}" as="
 <!doctype html>
 <html lang="zh-CN" data-theme-mode={themeMode} class="no-js">
   <head>
+<script is:inline>
+  // 检测设备是否支持黑白显示（电子墨水屏的特征）
+  const isEink = window.matchMedia('(monochrome)').matches;
+  
+  if (isEink) {
+    // 1. 强制修改 html 的主题为亮色
+    document.documentElement.setAttribute('data-theme-mode', 'light');
+    document.documentElement.classList.add('light-theme');
+    
+    // 2. 动态注入纯白洗白补丁的 CSS
+    const style = document.createElement('style');
+    style.innerHTML = `
+      /* 强制全局白底黑字 */
+      html, body, div, section, p, span, a, h1, h2, h3, li {
+        background-color: #ffffff !important;
+        background-image: none !important;
+        color: #000000 !important;
+        box-shadow: none !important;
+        text-shadow: none !important;
+        backdrop-filter: none !important;
+      }
+      /* 干掉所有图片、动画、装饰和复杂特效 */
+      body::before, .dashboard-stats, .music-player-group, .theme-toggle, .category-toggle, .site-card-icon {
+        display: none !important; 
+      }
+      /* 文字颜色修正，防止暗色变量干扰 */
+      .welcome-title, .welcome-subtitle, .category-header h2 {
+        background: none !important;
+        -webkit-text-fill-color: #000000 !important;
+        color: #000000 !important;
+        filter: none !important;
+      }
+      /* 卡片加边框区分 */
+      .site-card, section.category {
+        border: 1px solid #000000 !important;
+        margin-bottom: 10px !important;
+      }
+      /* 取消所有过渡动画 */
+      * { transition: none !important; animation: none !important; }
+    `;
+    document.head.appendChild(style);
+  }
+</script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script is:inline>
