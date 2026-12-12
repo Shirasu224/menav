@@ -99,6 +99,11 @@ categories:
         faviconUrl: https://favicondl.com/api/proxy?url=https%3A%2F%2Fsoconvert.com%2Ffav.ico%3Fv%3D3
         description: "So Convert"
         
+      - name: 废金银行
+        url: https://scrap.tf/
+        faviconUrl: https://favicondl.com/api/extract?url=scrap.tf&size=32
+        description: "Scrap TF"
+        
   - name: 建模学习
     icon: fa-solid fa-cube
     sites:
