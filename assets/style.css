@@ -838,3 +838,93 @@ section.category[data-name*="医谍"] .category-header h2::before {
 .sidebar.collapsed .submenu-item > span {
   display: none !important;
 }
+
+/* ================== 📖 Kindle 电子墨水屏专属降级排版 ================== */
+/* 媒体查询 monochrome 会自动识别黑白设备（如 Kindle） */
+@media (monochrome) {
+  
+  /* 1. 强制重置全局，变成纯白底黑字，去除所有透明和模糊 */
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: "Songti SC", "SimSun", serif !important; /* 改用宋体，Kindle 显示最清晰 */
+  }
+  
+  /* 干掉所有背景图、背景色和阴影 */
+  body::before, .sidebar, .site-card, section.category, .nav-item, .search-box {
+    background: none !important;
+    background-color: #ffffff !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    border: 1px solid #000000 !important; /* 用纯黑边框区分卡片 */
+  }
+
+  /* 2. 拯救标题：Kindle 不支持文字渐变，会导致字消失 */
+  .welcome-title, .dashboard-welcome h1, .dashboard-welcome p {
+    background: none !important;
+    -webkit-text-fill-color: #000000 !important;
+    color: #000000 !important;
+    filter: none !important;
+    text-shadow: none !important;
+  }
+
+  /* 3. 强制转为最原始的块级堆叠排版，取消所有定位 */
+  .dashboard-grid, .sites-grid, .nav-item, .page-template-bookmarks {
+    display: block !important; 
+    width: 100% !important;
+    margin-bottom: 10px !important;
+  }
+
+  /* 4. 隐藏所有非必要的装饰和功能（省电、防卡顿） */
+  .music-player-group, 
+  .dashboard-stats, /* 隐藏螃蟹 */
+  .theme-toggle, /* Kindle 不需要切换黑夜 */
+  .category-toggle, 
+  .site-card-icon i,
+  .search-engine-toggle, 
+  .search-shortcut-hint {
+    display: none !important;
+  }
+
+  /* 5. 取消所有动画，防止墨水屏疯狂闪烁 */
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  /* 6. 清理侧边栏，让主内容区占满全屏 */
+  .sidebar {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    border-right: none !important;
+    border-bottom: 2px solid #000000 !important;
+  }
+  
+  .layout {
+    display: block !important;
+  }
+  
+  .content {
+    padding: 10px !important;
+    width: 100% !important;
+  }
+
+  /* 7. 卡片内部间距微调，方便触摸点击 */
+  .site-card {
+    margin: 8px 0 !important;
+    padding: 15px !important;
+  }
+
+  /* 8. 强行显示分类标题的图标（如果是图片，确保它不被挤出屏幕） */
+  section.category .category-header h2 {
+    padding-left: 0 !important;
+  }
+  section.category .category-header h2::before {
+    position: relative !important;
+    left: 0 !important;
+    transform: none !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
+  }
+}
