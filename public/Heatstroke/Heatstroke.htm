@@ -50,7 +50,31 @@
       /* img { display: none !important; } */
     `;
     document.head.appendChild(style);
-
+    
+/* Kindle 专属排版优化 */
+html, body {
+  font-size: 1.2em !important; /* 增大基础字号 */
+  line-height: 1.8 !important; /* 行高至少1.8，防止粘连 */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+p, li, blockquote {
+  margin-bottom: 1.5em !important; /* 用下边距拉开段落距离 */
+  padding: 0 !important;
+  text-align: left !important; /* 避免两端对齐产生奇怪空隙 */
+}
+h1, h2, h3, h4 {
+  font-weight: normal !important; /* 加粗在墨水屏上会糊成灰块，改用常规字重 */
+  margin-top: 1.5em !important;
+  margin-bottom: 0.8em !important;
+}
+/* 移除所有可能导致排版错乱的阴影、圆角和背景 */
+* {
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
     // 强行切换回白天模式
     document.documentElement.classList.add('light-theme');
     document.documentElement.setAttribute('data-theme-mode', 'light');
